@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Give your game / page a title! -->
+  <title> Lights Out </title>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+  <!-- This will load the script file AFTER the document is loaded -->
+  <script src="levGame.js" defer></script>
+
+</head>
+
+<body>
+  <a href="index.html"><button class="gameBtn">Back</button></a><br><br>
+  <div class="gameTable">
+    <table>
+      <tr>
+        <table>
+          <td>
+            <img id="00" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="10" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="20" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="30" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="40" src="images/gray.jpg" width=80px height=80px>
+          </td>
+        </table>
+      </tr>
+      <tr>
+        <table>
+          <td>
+            <img id="01" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="11" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="21" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="31" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="41" src="images/gray.jpg" width=80px height=80px>
+          </td>
+        </table>
+      </tr>
+      <tr>
+        <table>
+          <td>
+            <img id="02" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="12" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="22" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="32" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="42" src="images/gray.jpg" width=80px height=80px>
+          </td>
+        </table>
+      </tr>
+      <tr>
+        <table>
+          <td>
+            <img id="03" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="13" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="23" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="33" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="43" src="images/gray.jpg" width=80px height=80px>
+          </td>
+        </table>
+      </tr>
+      <tr>
+        <table>
+          <td>
+            <img id="04" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="14" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="24" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="34" src="images/gray.jpg" width=80px height=80px>
+          </td>
+          <td>
+            <img id="44" src="images/gray.jpg" width=80px height=80px>
+          </td>
+        </table>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+
+
+  <button class="gameBtn" id="newGameBtn">New Game</button>
+  <button class="gameBtn" id="resetBtn">Reset</button>
+
+  <table class="scoreTable" border=1>
+    <tr>
+      <td>
+        <div>Moves Left<div id="movesCounter">0</div>
+        </div>
+      </td>
+      <td>
+        <div>Time Left (s)<div id="stopwatch">0</div>
+        </div>
+      </td>
+      <td>
+        <div>Level<div id="levCounter">0</div>
+        </div>
+      </td>
+    </tr>
+
+  </table>
+
+  <br>
+
+  <div id="winDisplay" class="winDisp" hidden="true">You lost 😭</div>
+
+  <br>
+
+  <a class="winDisp" id="reward" hidden="true" href="images/Yippee!.png" download="your_reward"> Click here for your reward!</a>
+</body>
+
+
+</html>

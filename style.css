@@ -1,0 +1,102 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #C9F0FF;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: lightgray;
+}
+
+.dropdown-content div {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition-duration: 0.3s;
+  background-color: white;
+  border-style: outset;
+  font-size: 20px;
+}
+
+.dropdown-content div :hover {
+  background-color: #47CBFF;
+  border-style: inset;
+  font-size: 22px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.scoreTable {
+  border-color: black;
+  border-width: 2px;
+  background-color: white;
+}
+
+.center {
+  margin: auto;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+}
+
+.btn {
+  transition-duration: 0.3s;
+  background-color: white;
+  border-style: outset;
+  font-size: 30px;
+  width: 30%;
+}
+
+.btn:hover {
+  background-color: #47CBFF;
+  border-style: inset;
+  font-size: 30px;
+  
+}
+
+.gameBtn {
+  transition-duration: 0.3s;
+  background-color: white;
+  border-style: outset;
+  font-size: 20px;
+}
+
+.gameBtn:hover {
+  background-color: #47CBFF;
+  border-style: inset;
+  font-size: 21px;
+  
+}
+
+.gameTable {
+  background-color: white;
+  width: 422px;
+}
+
+.winDisp {
+  font-size: 40px;
+  background-color: white;
+  width:200px;
+  text-decoration: none;
+  color: black;
+}
+
+.instrTxt {
+  font-size: 15px;
+  background-color: white;
+  color: black;
+  text-align: center;
+  margin: auto;
+  width: 70%;
+  padding: 10px;
+}

@@ -1,0 +1,11 @@
+Jakub, this is an excellent submission for the final project. I really like the multiple difficulty levels and the game is very easy to play. The code is easy enough to read and you commented it where necessary.
+
+I suppose if I had to give constructive criticism, I would recommend a pause feature where the timer stops counting up but the board is hidden while it is paused. But that's just me grasping at straws.
+
+I was unable to find any reproducable bugs.
+
+This is excellent work!
+
+Level 4++
+
+~ Mr. Brash
